@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product Team Performance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Product Team Performance</h1>
+      <div class="sub">Sprint metrics, velocity and individual delivery</div>
+    </div>
+    <select id="team" aria-label="Filter by team"></select>
+  </header>
+
+  <div class="grid" id="kpis"></div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Sprint velocity (planned vs completed points)</h2>
+    <div class="chart" id="chart"></div>
+    <div class="legend"><span><i class="dot" style="background:var(--line)"></i>Planned</span><span><i class="dot" style="background:var(--accent)"></i>Completed</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Team members <span class="sub">(click a header to sort)</span></h2>
+    <div class="tablewrap"><table>
+      <thead><tr>
+        <th data-k="name">Name</th><th data-k="team">Team</th><th data-k="role">Role</th>
+        <th data-k="done">Tasks done</th><th data-k="cycle">Cycle time (d)</th><th data-k="bugs">Bugs</th><th data-k="rate">Completion</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
